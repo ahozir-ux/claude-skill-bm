@@ -110,7 +110,7 @@ Please do not submit AI-generated BM text as examples without native speaker ver
 - [ ] Sabah/Sarawak address variants
 - [ ] Integration with `bm-address-normaliser` npm/pip library (coming separately)
 - [ ] Versioned releases with changelog
-
+- [ ] Powered by [bm-address-normaliser](https://github.com/ahozir-ux/bm-address-normaliser) for address expansion
 ---
 
 ## Disclaimer
