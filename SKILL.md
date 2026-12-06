@@ -273,7 +273,7 @@ The test for this register is simple: **a reader should glide through it on firs
 - **Passive is natural in BM** when the doer is unimportant ("Pelan ini diterbitkan pada November"). Use active when the doer matters ("MCMC menerbitkan pelan ini").
 - **No "adalah tentang"** for "is about". Use *menumpukan*, *berkisar tentang*, or restructure.
 
-### Voice and pronouns (proposed house style, to confirm)
+### Voice and pronouns (confirmed Dec 2026)
 | Who | Use | Notes |
 |---|---|---|
 | The publisher (e.g. Rekiran) | **kami** | "Pandangan kami", "kami membaca…" |

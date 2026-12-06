@@ -1,12 +1,12 @@
 # Changelog
 
-## [1.1.0] - 2026-12-06 (draft, pending review)
+## [1.1.0] - 2026-12-06
 
 ### Added
 - Register 3: Editorial BM for public-facing articles, newsletters and explainers
   - Flow rules: one idea per sentence, short-after-long rhythm, conditions as separate sentences, verbs over noun chains, one "yang" per clause, plain connectors, explain-then-name, read-aloud test
   - Grammar points that affect flow (ialah/adalah, no "di mana" relative, passive vs active, no "adalah tentang")
-  - Proposed pronoun house style (kami / kita / anda) and naming rules (SKMM vs MCMC pending, English titles, acronyms, numbers and dates)
+  - Pronoun house style (kami for the publisher, kita for Malaysians together, anda only for direct practical advice) and naming rules (MCMC, English titles, acronyms, numbers and dates)
   - Editorial headings and pull quotes
   - Technology and planning glossary (working list)
   - Before/after examples from Rekiran Brief BM readiness test 01
