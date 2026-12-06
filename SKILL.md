@@ -333,9 +333,39 @@ Better flow:
 Better flow:
 > "Terbitkan dokumen itu bersama angka asas 2026 bagi setiap teras. Dengan itu, semua pihak boleh menjejak kemajuan dari tahun pertama. Kita tidak perlu menunggu hingga tahun akhir."
 
+### Errors BM educators keep correcting (applies to all registers)
+Malaysian BM teachers on TikTok, Instagram and YouTube correct the same handful of errors again and again. These are the ones most likely to slip into AI-written BM.
+
+| Error | Correct | Rule |
+|---|---|---|
+| "adalah" before a noun ("Teras adalah bidang…") | "Teras **ialah** bidang…" | *ialah* before a noun or noun phrase; *adalah* before an adjective or adverbial phrase (kata pemeri) |
+| "dirumah", "dipejabat" | "**di rumah**", "**di pejabat**" | *di* as a preposition (kata sendi nama, place) is written apart; *di-* as a passive prefix is joined ("dibaca") |
+| "kepada Malaysia" for direction/place | "**ke** Malaysia" | *ke* for place, *kepada* for people or abstract things |
+| "daripada rumah" for place of origin | "**dari** rumah" | *dari* for place and time; *daripada* for people, sources and comparisons |
+| "citarasa" | "**cita rasa**" | Check DBP for compound spelling; many compounds are written apart |
+
+**Indonesian bleed.** Malaysian teachers report students picking up Indonesian forms from online content. Watch for these in AI output:
+
+| Indonesian | Malaysian BM |
+|---|---|
+| rumah sakit | hospital |
+| teman | kawan |
+| pemerintah | kerajaan |
+| kebijakan | dasar |
+| berhasil | berjaya |
+| kantor | pejabat |
+| mobil | kereta |
+| kayak (like) | macam / seperti |
+
+### Where new rules come from
+- **DBP PRPM (prpm.dbp.gov.my) is the final check.** Every new rule or term is verified there before it goes into this skill.
+- **BM educators** are a source of *which* errors matter in practice: for example Cikgu Zack Kirana (Saliza Ibrahim, TikTok @zackkirana27), known for corrections such as *ialah/adalah*, and Cikgu Gja (TikTok @cikgugja), who has flagged Indonesian forms in students' BM. Record the rule in your own words, credit the educator, and verify against DBP. Never copy their scripts.
+- **Monthly readiness tests** (e.g. the Rekiran Brief BM test) show which errors AI still makes. Each error found becomes a rule or an example here, logged in the CHANGELOG.
+
 ### Self-check before handing over
 - [ ] Every sentence carries one idea; none over about 25 words without reason.
 - [ ] No "di mana" relative, no "adalah tentang", no stacked "yang".
+- [ ] ialah/adalah, di/di-, ke/kepada and dari/daripada checked; no Indonesian forms.
 - [ ] Terms explained before they are named; English in brackets once.
 - [ ] Pronouns follow the house table.
 - [ ] Read aloud once, start to finish.

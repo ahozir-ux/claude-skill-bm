@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.2.0] - 2026-12-06
+
+### Added
+- "Errors BM educators keep correcting": ialah/adalah, di vs di-, ke/kepada, dari/daripada, compound spelling
+- Indonesian-bleed table (rumah sakit → hospital, teman → kawan, pemerintah → kerajaan, and others)
+- "Where new rules come from": DBP PRPM as the final check; BM educators (e.g. Cikgu Zack Kirana, Cikgu Gja) as a guide to which errors matter, credited and paraphrased, never copied; monthly readiness tests as the feedback loop
+- Two self-check items
+
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
