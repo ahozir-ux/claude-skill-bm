@@ -14,7 +14,7 @@
 
 ### Changed
 - Register 2 terminology: "MCMC" replaces "SKMM" in BM text (the commission no longer uses the Malay abbreviation; MCMC's own BM statements and Bernama BM use "MCMC")
-- Glossary confirmed by Hozir: pemangkin (enabler), angka asas (baseline), papan pemuka (dashboard), teras (thrust); "kotak pasir kawal selia" provisional pending a DBP/PRPM check
+- Glossary confirmed by Hozir: pemangkin (enabler), angka asas (baseline), papan pemuka (dashboard), teras (thrust); regulatory sandbox = "medan ujian regulatori" and software sandbox = "medan ujian" (both from DBP PRPM)
 
 ### Why
 - Rekiran Brief BM test 01 (Dec 2026): v1.0.0 lifted accuracy, flow, terminology and register by about a point each over plain translation, but clarity stayed at 3/5 and the reader found the flow needed heavy editing. Register 3 targets reading flow.

@@ -263,7 +263,7 @@ The test for this register is simple: **a reader should glide through it on firs
    - ✅ "MCMC memantau prestasi perkhidmatan…"
 6. **One "yang" per clause.** Two or more "yang" in a row means the sentence needs splitting.
 7. **Carry the reader between sentences** with plain connectors: *Jadi, Sebab itu, Namun, Malah, Maksudnya, Pada masa yang sama.* Avoid stiff letter-style links (*Walau bagaimanapun, Sehubungan dengan itu, Adalah didapati*) in editorial writing.
-8. **Explain first, then name.** Give the plain meaning, then the term in bold. Put the English term in brackets on first use only: "**kotak pasir kawal selia** (*regulatory sandbox*)".
+8. **Explain first, then name.** Give the plain meaning, then the term in bold. Put the English term in brackets on first use only: "**medan ujian regulatori** (*regulatory sandbox*)".
 9. **Paragraphs of two to four sentences.** One paragraph, one step in the argument.
 10. **Read it aloud.** If you run out of breath or have to reread, rewrite.
 
@@ -299,7 +299,8 @@ Tone: a friendly expert talking to a smart neighbour. Warm, confident, never pre
 | meaningful connectivity | kesalinghubungan bermakna | |
 | universal service | perkhidmatan sejagat | |
 | spectrum | spektrum | |
-| regulatory sandbox | kotak pasir kawal selia (*regulatory sandbox*) | **Provisional:** no DBP entry confirmed yet; Malaysian regulators (BNM, SC) use the English "Regulatory Sandbox". Keep the English in brackets until checked in PRPM |
+| regulatory sandbox | medan ujian regulatori | DBP (PRPM): "National Regulatory Sandbox" = *Medan Ujian Regulatori Negara* (Undang-undang). Avoid *kotak pasir* (literal). Add *(regulatory sandbox)* on first use, since BNM and SC publish the English name |
+| sandbox (software) | medan ujian | DBP (PRPM), bidang Komputer |
 | strategic thrust | teras strategik (teras) | Confirmed Dec 2026 |
 | enabler (in a plan) | pemangkin | Confirmed Dec 2026. Avoid *pemboleh* (calque) |
 | baseline | angka asas | Confirmed Dec 2026. Avoid *garis dasar* (calque) |
