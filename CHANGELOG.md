@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.1.0] - 2026-12-06 (draft, pending review)
+
+### Added
+- Register 3: Editorial BM for public-facing articles, newsletters and explainers
+  - Flow rules: one idea per sentence, short-after-long rhythm, conditions as separate sentences, verbs over noun chains, one "yang" per clause, plain connectors, explain-then-name, read-aloud test
+  - Grammar points that affect flow (ialah/adalah, no "di mana" relative, passive vs active, no "adalah tentang")
+  - Proposed pronoun house style (kami / kita / anda) and naming rules (SKMM vs MCMC pending, English titles, acronyms, numbers and dates)
+  - Editorial headings and pull quotes
+  - Technology and planning glossary (working list)
+  - Before/after examples from Rekiran Brief BM readiness test 01
+  - Self-check list
+
+### Why
+- Rekiran Brief BM test 01 (Dec 2026): v1.0.0 lifted accuracy, flow, terminology and register by about a point each over plain translation, but clarity stayed at 3/5 and the reader found the flow needed heavy editing. Register 3 targets reading flow.
+
+
 ## [1.0.0] - 2026-06-13
 
 ### Added

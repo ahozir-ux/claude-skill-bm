@@ -1,6 +1,6 @@
 # claude-skill-bm
 
-A Claude skill for Bahasa Malaysia — covering two registers used daily by Malaysian professionals and developers.
+A Claude skill for Bahasa Malaysia — covering three registers used daily by Malaysian professionals, writers and developers.
 
 Built by [@ahozir-ux](https://github.com/ahozir-ux).
 
@@ -8,13 +8,16 @@ Built by [@ahozir-ux](https://github.com/ahozir-ux).
 
 ## What This Skill Does
 
-Installs two BM language registers into your Claude environment:
+Installs three BM language registers into your Claude environment:
 
 **Register 1 — Conversational & Islamic BM**
 For app interfaces, notifications, Islamic reflection content, and user-facing copy. Covers correct Islamic terminology, natural Malaysian phrasing, UI copy patterns, and common English-to-BM translation errors to avoid.
 
 **Register 2 — Formal Regulatory & Corporate BM**
 For government correspondence, MCMC licensing documents, ministerial briefs, and surat rasmi. Covers correct structure, honorific usage, regulatory terminology (AKM 1998, SKMM, NFP/NSP/ASP licences), and formal language patterns.
+
+**Register 3 — Editorial BM**
+For public-facing articles, newsletters and explainers on technology, telecoms, AI and the economy. Puts reading flow first: one idea per sentence, plain connectors, explain-then-name, a working technology glossary, and before/after examples. First built for the Rekiran Brief.
 
 **Bonus — Address Normalisation Reference**
 Abbreviation expansion table (JLN→Jalan, KG→Kampung, TMN→Taman), ambiguous case handling, and TTS pronunciation guide for Malaysian addresses.
@@ -80,7 +83,7 @@ See the `/examples` folder for sample inputs and expected outputs:
 
 ## Token Cost
 
-This skill file is approximately 2,000 tokens. It loads once at session start. At Claude API pricing, cost per session is a fraction of a US cent. For personal Claude.ai subscribers, it draws from your existing plan — no additional charge.
+This skill file is approximately 4,000 tokens. It loads once at session start. At Claude API pricing, cost per session is a fraction of a US cent. For personal Claude.ai subscribers, it draws from your existing plan — no additional charge.
 
 ---
 
