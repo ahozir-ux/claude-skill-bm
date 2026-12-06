@@ -344,6 +344,17 @@ Malaysian BM teachers on TikTok, Instagram and YouTube correct the same handful 
 | "daripada rumah" for place of origin | "**dari** rumah" | *dari* for place and time; *daripada* for people, sources and comparisons |
 | "citarasa" | "**cita rasa**" | Check DBP for compound spelling; many compounds are written apart |
 
+**Word forms checked in DBP PRPM (Dec 2026)** — from points raised by Cikgu Zack Kirana and her viewers:
+
+| Avoid | Use | DBP evidence |
+|---|---|---|
+| mee | **mi** | Kamus Dewan: *mi* (yellow noodles of wheat flour); "mee" is not a Malay headword |
+| bazaar | **bazar** | Kamus Dewan: *bazar*; "bazaar" appears only as the English source word |
+| ole-ole | **oleh-oleh** | Kamus Pelajar: *oleh-oleh*, "buah tangan"; "ole-ole" not listed |
+| croissant | **kroisan** | Kamus Dewan and DBP istilah: *kroisan* (also *roti tanduk*, *roti bulan sabit*) |
+| mempermudahkan / dipermudahkan | **mempermudah / dipermudah** | Kamus Pelajar, under *mudah*: *mempermudah* = "menjadikan lebih mudah"; the *-kan* form is not given as a derivative |
+| perlantikan | **pelantikan** | Kamus Dewan and Kamus Pelajar, under *lantik*: *pelantikan* = "perihal, perbuatan melantik". *Perlantikan* still appears in some DBP text, but the root entry gives *pelantikan* |
+
 **Indonesian bleed.** Malaysian teachers report students picking up Indonesian forms from online content. Watch for these in AI output:
 
 | Indonesian | Malaysian BM |

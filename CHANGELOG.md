@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.0] - 2026-12-06
+
+### Added
+- "Word forms checked in DBP PRPM": mi (not mee), bazar (not bazaar), oleh-oleh (not ole-ole), kroisan (croissant), mempermudah/dipermudah (not -kan), pelantikan (not perlantikan), each with its DBP evidence. Candidates came from Cikgu Zack Kirana's TikTok lessons and viewer questions.
+
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
