@@ -180,7 +180,7 @@ Dengan hormat, saya/kami merujuk kepada perkara di atas.
 
 | Istilah Rasmi | Singkatan | Konteks |
 |--------------|-----------|---------|
-| Suruhanjaya Komunikasi dan Multimedia Malaysia | SKMM / MCMC | Guna "SKMM" dalam BM, "MCMC" dalam Inggeris |
+| Suruhanjaya Komunikasi dan Multimedia Malaysia | MCMC | Guna "MCMC" dalam BM dan Inggeris. Singkatan Melayu "SKMM" tidak lagi digunakan oleh suruhanjaya (dikemas kini Dis 2026) |
 | Akta Komunikasi dan Multimedia 1998 | AKM 1998 | Bukan "CMA" dalam BM teks |
 | Lesen Kemudahan Rangkaian | NFP | Network Facilities Provider |
 | Lesen Perkhidmatan Rangkaian | NSP | Network Services Provider |
@@ -260,7 +260,7 @@ The test for this register is simple: **a reader should glide through it on firs
 4. **Subject first, then the point.** Open with who or what, then what happened. Avoid opening with a long clause the reader must hold in mind.
 5. **Verbs, not noun chains.** Break pe-…-an / ke-…-an stacks.
    - ❌ "Pelaksanaan pemantauan prestasi perkhidmatan…"
-   - ✅ "SKMM memantau prestasi perkhidmatan…"
+   - ✅ "MCMC memantau prestasi perkhidmatan…"
 6. **One "yang" per clause.** Two or more "yang" in a row means the sentence needs splitting.
 7. **Carry the reader between sentences** with plain connectors: *Jadi, Sebab itu, Namun, Malah, Maksudnya, Pada masa yang sama.* Avoid stiff letter-style links (*Walau bagaimanapun, Sehubungan dengan itu, Adalah didapati*) in editorial writing.
 8. **Explain first, then name.** Give the plain meaning, then the term in bold. Put the English term in brackets on first use only: "**kotak pasir kawal selia** (*regulatory sandbox*)".
@@ -270,7 +270,7 @@ The test for this register is simple: **a reader should glide through it on firs
 ### Grammar points that affect flow
 - **ialah / adalah:** *ialah* before a noun ("Teras ialah bidang tumpuan utama"); *adalah* before an adjective or phrase, and use it sparingly. Often neither is needed ("Kosnya RM2.7 bilion").
 - **Avoid "di mana" as a relative pronoun** (English calque). Use *yang*, *tempat*, or restructure.
-- **Passive is natural in BM** when the doer is unimportant ("Pelan ini diterbitkan pada November"). Use active when the doer matters ("SKMM menerbitkan pelan ini").
+- **Passive is natural in BM** when the doer is unimportant ("Pelan ini diterbitkan pada November"). Use active when the doer matters ("MCMC menerbitkan pelan ini").
 - **No "adalah tentang"** for "is about". Use *menumpukan*, *berkisar tentang*, or restructure.
 
 ### Voice and pronouns (proposed house style, to confirm)
@@ -284,7 +284,7 @@ The test for this register is simple: **a reader should glide through it on firs
 Tone: a friendly expert talking to a smart neighbour. Warm, confident, never preachy, never surat rasmi.
 
 ### Names and titles
-- **SKMM or MCMC:** *house decision pending.* Default: full name and "SKMM" on first mention ("Suruhanjaya Komunikasi dan Multimedia Malaysia (SKMM)"), "SKMM" after. Keep brand or programme names as published (e.g. "MCMC P2630" stays as the plan's own title).
+- **MCMC, not SKMM (decided Dec 2026).** First mention: "Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC)", then "MCMC". This follows MCMC's own BM statements and Bernama BM usage; the Malay abbreviation SKMM has been dropped by the commission. Programme names stay as published (e.g. "MCMC P2630").
 - **English document titles:** keep the official title in quotation marks, with a short BM gloss in brackets on first mention: "Delivering Inclusivity" (dokumen sasaran dan ukuran pelan).
 - **Acronyms readers know in English** (CTO, AI, 5G): keep as is. Expand only if an ordinary reader would not know them.
 - **Numbers and dates:** 49.6 juta; RM2.7 bilion; 61.1 peratus (or 61.1% in tables); 15 Disember 2026.
@@ -299,11 +299,11 @@ Tone: a friendly expert talking to a smart neighbour. Warm, confident, never pre
 | meaningful connectivity | kesalinghubungan bermakna | |
 | universal service | perkhidmatan sejagat | |
 | spectrum | spektrum | |
-| regulatory sandbox | kotak pasir kawal selia | "kotak pasir" alone is unclear on first use |
-| strategic thrust | teras strategik | |
-| enabler (in a plan) | pemangkin | *pemboleh* reads as a calque; *pemboleh daya* acceptable |
-| baseline | angka asas / data asas | *garis dasar* reads as a calque |
-| dashboard | papan pemuka | |
+| regulatory sandbox | kotak pasir kawal selia (*regulatory sandbox*) | **Provisional:** no DBP entry confirmed yet; Malaysian regulators (BNM, SC) use the English "Regulatory Sandbox". Keep the English in brackets until checked in PRPM |
+| strategic thrust | teras strategik (teras) | Confirmed Dec 2026 |
+| enabler (in a plan) | pemangkin | Confirmed Dec 2026. Avoid *pemboleh* (calque) |
+| baseline | angka asas | Confirmed Dec 2026. Avoid *garis dasar* (calque) |
+| dashboard | papan pemuka | Confirmed Dec 2026 |
 | companion document | dokumen pengiring | *dokumen pendamping* |
 | broadband subscriptions | langganan jalur lebar | |
 | coverage | liputan | |
@@ -320,10 +320,10 @@ Better flow:
 
 ---
 
-> "Skop yang lebih luas pula mengakui hakikat bahawa rakyat kini berurusan dengan dunia SKMM melalui aplikasi, platform dan AI, bukan sekadar menara."
+> "Skop yang lebih luas pula mengakui hakikat bahawa rakyat kini berurusan dengan dunia MCMC melalui aplikasi, platform dan AI, bukan sekadar menara."
 
 Better flow:
-> "Skop pelan ini juga lebih luas. Hari ini, kita berurusan dengan dunia SKMM melalui aplikasi, platform dan AI, bukan melalui menara semata-mata."
+> "Skop pelan ini juga lebih luas. Hari ini, kita berurusan dengan dunia MCMC melalui aplikasi, platform dan AI, bukan melalui menara semata-mata."
 
 ---
 
