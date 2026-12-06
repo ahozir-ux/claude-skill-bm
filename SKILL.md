@@ -1,10 +1,10 @@
 ---
 name: bm-language
-description: "Use this skill whenever writing, reviewing, or correcting Bahasa Malaysia text. Covers two registers: (1) conversational/Islamic BM for app interfaces, notifications, and reflective content (Islamic apps, Muslim lifestyle products); (2) formal regulatory/corporate BM for government correspondence, licensing documents, ministerial briefs, and institutional communications. Triggers: any request to write, translate, or improve BM text; any mention of surat rasmi, notifikasi, UI copy in BM, Islamic reflection text, MCMC correspondence, or Malaysian government documents. Also trigger when BM output sounds unnatural, too formal for context, or reads like direct translation from English."
+description: "Use this skill whenever writing, reviewing, or correcting Bahasa Malaysia text. Covers three registers: (1) conversational/Islamic BM for app interfaces, notifications, and reflective content (Islamic apps, Muslim lifestyle products); (2) formal regulatory/corporate BM for government correspondence, licensing documents, ministerial briefs, and institutional communications; (3) editorial BM for public-facing articles, newsletters and explainers on technology, telecoms, AI and the economy. Triggers: any request to write, translate, or improve BM text; any mention of surat rasmi, notifikasi, BM articles or newsletters, UI copy in BM, Islamic reflection text, MCMC correspondence, or Malaysian government documents. Also trigger when BM output sounds unnatural, too formal for context, or reads like direct translation from English."
 ---
 
 # Bahasa Malaysia Language Skill
-## Two Registers: Conversational/Islamic | Formal Regulatory
+## Three Registers: Conversational/Islamic | Formal Regulatory | Editorial
 
 ---
 
@@ -180,7 +180,7 @@ Dengan hormat, saya/kami merujuk kepada perkara di atas.
 
 | Istilah Rasmi | Singkatan | Konteks |
 |--------------|-----------|---------|
-| Suruhanjaya Komunikasi dan Multimedia Malaysia | SKMM / MCMC | Guna "SKMM" dalam BM, "MCMC" dalam Inggeris |
+| Suruhanjaya Komunikasi dan Multimedia Malaysia | MCMC | Guna "MCMC" dalam BM dan Inggeris. Singkatan Melayu "SKMM" tidak lagi digunakan oleh suruhanjaya (dikemas kini Dis 2026) |
 | Akta Komunikasi dan Multimedia 1998 | AKM 1998 | Bukan "CMA" dalam BM teks |
 | Lesen Kemudahan Rangkaian | NFP | Network Facilities Provider |
 | Lesen Perkhidmatan Rangkaian | NSP | Network Services Provider |
@@ -242,6 +242,103 @@ Higher formality than surat rasmi. Key differences:
 - **Cadangan** section uses passive voice deliberately: "Adalah dicadangkan supaya Jemaah Menteri bersetuju..."
 - **Implikasi** section must cover: kewangan, perundangan, dan sosial
 - Avoid first person "saya/kami" in the body — write institutionally
+
+---
+
+## REGISTER 3: Editorial BM (articles, briefs, explainers)
+*For: public-facing articles, newsletters and explainers on technology, telecommunications, AI and the economy, written for a wide Malaysian readership. First built for the Rekiran Brief (v1.1.0, December 2026).*
+
+The test for this register is simple: **a reader should glide through it on first reading.** Natural phrasing (Register 1's principle) is necessary but not enough. Flow and clarity come first.
+
+---
+
+### Flow rules (most important)
+
+1. **One idea per sentence.** If a sentence carries two ideas joined by "dan", "serta" or a comma, split it. Aim for 12–20 words; go over 25 only for a reason.
+2. **Short after long.** Follow a long sentence with a short one. Rhythm keeps the reader moving.
+3. **Lists of conditions become short sentences.** Four conditions packed into one sentence ("apabila … , … , … dan …") lose the reader. Name the number first, then give each one its own sentence.
+4. **Subject first, then the point.** Open with who or what, then what happened. Avoid opening with a long clause the reader must hold in mind.
+5. **Verbs, not noun chains.** Break pe-…-an / ke-…-an stacks.
+   - ❌ "Pelaksanaan pemantauan prestasi perkhidmatan…"
+   - ✅ "MCMC memantau prestasi perkhidmatan…"
+6. **One "yang" per clause.** Two or more "yang" in a row means the sentence needs splitting.
+7. **Carry the reader between sentences** with plain connectors: *Jadi, Sebab itu, Namun, Malah, Maksudnya, Pada masa yang sama.* Avoid stiff letter-style links (*Walau bagaimanapun, Sehubungan dengan itu, Adalah didapati*) in editorial writing.
+8. **Explain first, then name.** Give the plain meaning, then the term in bold. Put the English term in brackets on first use only: "**medan ujian regulatori** (*regulatory sandbox*)".
+9. **Paragraphs of two to four sentences.** One paragraph, one step in the argument.
+10. **Read it aloud.** If you run out of breath or have to reread, rewrite.
+
+### Grammar points that affect flow
+- **ialah / adalah:** *ialah* before a noun ("Teras ialah bidang tumpuan utama"); *adalah* before an adjective or phrase, and use it sparingly. Often neither is needed ("Kosnya RM2.7 bilion").
+- **Avoid "di mana" as a relative pronoun** (English calque). Use *yang*, *tempat*, or restructure.
+- **Passive is natural in BM** when the doer is unimportant ("Pelan ini diterbitkan pada November"). Use active when the doer matters ("MCMC menerbitkan pelan ini").
+- **No "adalah tentang"** for "is about". Use *menumpukan*, *berkisar tentang*, or restructure.
+
+### Voice and pronouns (confirmed Dec 2026)
+| Who | Use | Notes |
+|---|---|---|
+| The publisher (e.g. Rekiran) | **kami** | "Pandangan kami", "kami membaca…" |
+| Malaysians together | **kita** | "sejauh mana kita sudah melangkah" |
+| The reader, when giving direct practical advice | **anda** | Sparingly, mainly in "Mengurangkan risiko" style sections |
+| Avoid | *kamu / kau* (too casual), *tuan/puan* (letter register) | |
+
+Tone: a friendly expert talking to a smart neighbour. Warm, confident, never preachy, never surat rasmi.
+
+### Names and titles
+- **MCMC, not SKMM (decided Dec 2026).** First mention: "Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC)", then "MCMC". This follows MCMC's own BM statements and Bernama BM usage; the Malay abbreviation SKMM has been dropped by the commission. Programme names stay as published (e.g. "MCMC P2630").
+- **English document titles:** keep the official title in quotation marks, with a short BM gloss in brackets on first mention: "Delivering Inclusivity" (dokumen sasaran dan ukuran pelan).
+- **Acronyms readers know in English** (CTO, AI, 5G): keep as is. Expand only if an ordinary reader would not know them.
+- **Numbers and dates:** 49.6 juta; RM2.7 bilion; 61.1 peratus (or 61.1% in tables); 15 Disember 2026.
+
+### Headings and pull quotes
+- Short, natural phrases or questions, not labels: *Ringkasnya · Siapa yang terkesan · Pandangan kami · Sisi yang lain · Mengurangkan risiko · Apa yang kami pantau · Istilah penting.*
+- Pull quotes: one short sentence, conversational, no jargon.
+
+### Technology and planning glossary (working list; check against DBP usage)
+| English | BM (preferred) | Avoid / notes |
+|---|---|---|
+| meaningful connectivity | kesalinghubungan bermakna | |
+| universal service | perkhidmatan sejagat | |
+| spectrum | spektrum | |
+| regulatory sandbox | medan ujian regulatori | DBP (PRPM): "National Regulatory Sandbox" = *Medan Ujian Regulatori Negara* (Undang-undang). Avoid *kotak pasir* (literal). Add *(regulatory sandbox)* on first use, since BNM and SC publish the English name |
+| sandbox (software) | medan ujian | DBP (PRPM), bidang Komputer |
+| strategic thrust | teras strategik (teras) | Confirmed Dec 2026 |
+| enabler (in a plan) | pemangkin | Confirmed Dec 2026. Avoid *pemboleh* (calque) |
+| baseline | angka asas | Confirmed Dec 2026. Avoid *garis dasar* (calque) |
+| dashboard | papan pemuka | Confirmed Dec 2026 |
+| companion document | dokumen pengiring | *dokumen pendamping* |
+| broadband subscriptions | langganan jalur lebar | |
+| coverage | liputan | |
+| gains (improvement) | peningkatan / langkah seterusnya | never *keuntungan* (profit) |
+| stakeholder | pihak berkepentingan | |
+| early-warning system | sistem amaran awal | |
+
+### Before and after (from Rekiran Brief BM test 01, December 2026)
+Sounds natural, but flow can improve (scored 3/5 on clarity):
+> "Sesuatu sambungan hanya benar-benar dikira apabila mutunya cukup baik, harganya mampu dibayar, perantinya berfungsi, dan penggunanya mahir serta selamat."
+
+Better flow:
+> "Sambungan hanya bermakna jika memenuhi empat syarat. Taliannya cukup baik untuk digunakan. Harganya mampu dibayar. Perantinya berfungsi. Penggunanya pula tahu menggunakannya dengan selamat."
+
+---
+
+> "Skop yang lebih luas pula mengakui hakikat bahawa rakyat kini berurusan dengan dunia MCMC melalui aplikasi, platform dan AI, bukan sekadar menara."
+
+Better flow:
+> "Skop pelan ini juga lebih luas. Hari ini, kita berurusan dengan dunia MCMC melalui aplikasi, platform dan AI, bukan melalui menara semata-mata."
+
+---
+
+> "Jika ia diterbitkan bersama angka permulaan 2026 bagi setiap teras, semua pihak boleh menjejak kemajuan sejak tahun pertama, bukan hanya pada tahun akhir."
+
+Better flow:
+> "Terbitkan dokumen itu bersama angka asas 2026 bagi setiap teras. Dengan itu, semua pihak boleh menjejak kemajuan dari tahun pertama. Kita tidak perlu menunggu hingga tahun akhir."
+
+### Self-check before handing over
+- [ ] Every sentence carries one idea; none over about 25 words without reason.
+- [ ] No "di mana" relative, no "adalah tentang", no stacked "yang".
+- [ ] Terms explained before they are named; English in brackets once.
+- [ ] Pronouns follow the house table.
+- [ ] Read aloud once, start to finish.
 
 ---
 
@@ -310,6 +407,7 @@ Use this skill when:
 - Expanding or normalising Malaysian address strings
 - Checking correct honorific usage for government correspondence
 - Writing Islamic reflection content that needs to feel natural in BM
+- Writing or translating BM articles, newsletters or explainers for a general readership (Register 3)
 
 Do NOT use for:
 - Indonesian Bahasa (different register, different conventions)

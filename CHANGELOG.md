@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.1.0] - 2026-12-06
+
+### Added
+- Register 3: Editorial BM for public-facing articles, newsletters and explainers
+  - Flow rules: one idea per sentence, short-after-long rhythm, conditions as separate sentences, verbs over noun chains, one "yang" per clause, plain connectors, explain-then-name, read-aloud test
+  - Grammar points that affect flow (ialah/adalah, no "di mana" relative, passive vs active, no "adalah tentang")
+  - Pronoun house style (kami for the publisher, kita for Malaysians together, anda only for direct practical advice) and naming rules (MCMC, English titles, acronyms, numbers and dates)
+  - Editorial headings and pull quotes
+  - Technology and planning glossary (working list)
+  - Before/after examples from Rekiran Brief BM readiness test 01
+  - Self-check list
+
+### Changed
+- Register 2 terminology: "MCMC" replaces "SKMM" in BM text (the commission no longer uses the Malay abbreviation; MCMC's own BM statements and Bernama BM use "MCMC")
+- Glossary confirmed by Hozir: pemangkin (enabler), angka asas (baseline), papan pemuka (dashboard), teras (thrust); regulatory sandbox = "medan ujian regulatori" and software sandbox = "medan ujian" (both from DBP PRPM)
+
+### Why
+- Rekiran Brief BM test 01 (Dec 2026): v1.0.0 lifted accuracy, flow, terminology and register by about a point each over plain translation, but clarity stayed at 3/5 and the reader found the flow needed heavy editing. Register 3 targets reading flow.
+
+
 ## [1.0.0] - 2026-06-13
 
 ### Added
